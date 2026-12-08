@@ -1,0 +1,18 @@
+[
+    {
+        "title": "c++",
+        "author": "A. Yousuf",
+        "book_id": "1001",
+        "borrower": "Ahmed",
+        "lending_date": "2026-12-07",
+        "status": "lent"
+    },
+    {
+        "title": "PHP Guide",
+        "author": "Samsam",
+        "book_id": "1002",
+        "borrower": null,
+        "lending_date": null,
+        "status": "available"
+    }
+]
